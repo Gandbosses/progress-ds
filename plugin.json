@@ -1,8 +1,8 @@
 {
   "name": "progress-ds",
   "displayName": "Progress Design System",
-  "version": "1.0.0",
-  "description": "Progress Design System v1.0.0 — generates consistent Figma screens and Web UI using semantic Light/Dark tokens, 4px spacing scale, Inter typography, and Auto Layout components.",
+  "version": "1.0.1",
+  "description": "Progress Design System v1.0.1 — generates consistent Figma screens and Web UI using semantic Light/Dark tokens, 4px spacing scale, Inter typography, and Auto Layout components.",
   "author": {
     "name": "SunG (Gandbosses)",
     "url": "https://github.com/Gandbosses"

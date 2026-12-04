@@ -1,9 +1,9 @@
 ---
 name: progress-ds
-description: "Progress Design System v1.0.0 — official design skill for generating, editing, and auditing Figma mockups (via Figma MCP) and responsive Web UI for Progress (smart energy-based task, habit, focus timer, and gamified productivity app). Contains Light/Dark semantic color tokens, 4px spacing scale, Inter text styles, 24x24 outline stroke icons, and 16 Auto Layout components. Use when creating, updating, or reviewing any screen, modal, drawer, card, or UI code for Progress or when the user asks to design with the Progress Design System."
+description: "Progress Design System v1.0.1 — official design skill for generating, editing, and auditing Figma mockups (via Figma MCP) and responsive Web UI for Progress (smart energy-based task, habit, focus timer, and gamified productivity app). Contains Light/Dark semantic color tokens, 4px spacing scale, Inter text styles, 24x24 outline stroke icons, and 16 Auto Layout components. Use when creating, updating, or reviewing any screen, modal, drawer, card, or UI code for Progress or when the user asks to design with the Progress Design System."
 ---
 
-# Progress Design System Skill (`v1.0.0`)
+# Progress Design System Skill (`v1.0.1`)
 
 This skill teaches the AI agent how to assemble **100% design-system-compliant Figma screens and Web UI** for **Progress** — a calm, energy-aware productivity platform for students and knowledge workers supporting **Kazakh (`ҚАЗ`), Russian (`РУС`), and English (`EN`)** across **Desktop (`1440×1024`)** and **Mobile (`390×844`)** in **Light and Dark** themes.
 

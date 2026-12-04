@@ -2,6 +2,12 @@
 
 All notable changes to the **Progress Design System (`progress-ds`)** plugin and skill are documented in this file.
 
+## [1.0.1] — 2026-12-04
+
+### Updated
+- Added exact 40-character Figma component & variant keys (`c.key`) for all 16 `P2/*` and `Progress/*` component sets in `references/keys.md` (`importComponentByKeyAsync` ready).
+- Bumped plugin and skill version to `1.0.1` across `plugin.json`, `.claude-plugin/marketplace.json`, and `SKILL.md`.
+
 ## [1.0.0] — 2026-12-04
 
 ### Added
