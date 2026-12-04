@@ -117,3 +117,20 @@ Inspect these existing screens on Page `2:359` (`Section 2208:474`) before compo
 - `P2 · Desktop · Панель · Уақыт блогын өңдеу` (`420px` right drawer)
 - `P2 · Desktop · Бос күй (Empty State)` (`1440×1024`)
 - `P2 · Mobile · Бүгін (Жарық / Қараңғы)` (`390×844`, mobile bottom nav)
+
+---
+
+## 5. Gamification Components (added in v1.1.0 — Kit `2209:393`)
+
+| Component / Set Name | Node ID | Component Key | Variants | Text Properties |
+| :--- | :--- | :--- | :--- | :--- |
+| `P2/ShopItem` | `2236:425` | `50243d98a62e85bd8595671100cd7756717c94e9` | `State`: `Buy`, `Preview`, `Active` | `Title`, `Desc`, `BtnLabel` |
+| `P2/AchievementBadge` | `2236:446` | `20f3aaef06e80aff50cafb24d37fc4ede44fdb0f` | `State`: `Unlocked`, `Progress` | `Title`, `Desc`, `Status` |
+
+## 6. Reference Screens added in v1.1.0 (Page `2:359`, Section `2208:474`, x=6320)
+
+- `2237:393` — Тіркелу және Кіру (Registration / Login, Dark)
+- `2237:475` — Онбординг · Бағыт таңдау (Onboarding, Dark)
+- `2237:555` — Оқу және Фокус-таймер (Courses + Pomodoro dial, Dark)
+- `2238:455` — Дүкен · Монеталар және Live Preview (Shop, Dark)
+- `2238:639` — Профиль және Жетістіктер (Profile + 6 Achievements, Dark)

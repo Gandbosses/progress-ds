@@ -1,7 +1,7 @@
-{
+﻿{
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "progress-ds-marketplace",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Design System skill marketplace for Progress — smart energy-aware task, habit, and focus platform (Figma + Web UI).",
   "owner": {
     "name": "SunG (Gandbosses)",
@@ -11,8 +11,8 @@
     {
       "name": "progress-ds",
       "source": "./",
-      "version": "1.0.1",
-      "description": "Progress Design System v1.0.1 — Figma & Web UI generation skill with semantic Light/Dark tokens, 4px spacing scale, Inter typography, stroke icons, and 16 Auto Layout components.",
+      "version": "1.1.0",
+      "description": "Progress Design System v1.1.0 — Figma & Web UI generation skill with semantic Light/Dark tokens, 4px spacing scale, Inter typography, stroke icons, and 16 Auto Layout components.",
       "author": {
         "name": "SunG (Gandbosses)",
         "email": "tenizbaysungat@gmail.com"

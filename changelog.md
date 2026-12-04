@@ -1,6 +1,11 @@
-# Changelog
+﻿# Changelog
 
 All notable changes to the **Progress Design System (`progress-ds`)** plugin and skill are documented in this file.
+
+## [1.1.0] — 2026-12-05
+
+### Added
+- Components P2/ShopItem and P2/AchievementBadge; 5 new Figma screens (Registration/Login, Onboarding, Learn + Focus Timer, Shop + Live Preview, Profile + Achievements); calm dark tokens synced with web app.
 
 ## [1.0.1] — 2026-12-04
 
@@ -16,3 +21,4 @@ All notable changes to the **Progress Design System (`progress-ds`)** plugin and
 - Extracted `references/tokens.md` from Figma file `7I7EYi1I6V0GYq32dmPysP` (`Progress · Негіздер`, `Progress 2.0 · Жарық`, `Progress 2.0 · Қараңғы`) plus the 4 Web dark palettes (`default-violet`, `minimal-mono`, `warm-obsidian`, `deep-emerald`).
 - Extracted `references/keys.md` covering all 16 UI Kit & UI Kit 2.0 components, Node IDs, variant properties, and non-destructive Plugin API instantiation helpers.
 - Extracted `references/icons.md` with 21 unified `24×24` 2px-stroke SVG icons and the accessible 3-bar energy level meter.
+
