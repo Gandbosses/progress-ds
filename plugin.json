@@ -1,0 +1,21 @@
+{
+  "name": "progress-ds",
+  "displayName": "Progress Design System",
+  "version": "1.0.0",
+  "description": "Progress Design System v1.0.0 — generates consistent Figma screens and Web UI using semantic Light/Dark tokens, 4px spacing scale, Inter typography, and Auto Layout components.",
+  "author": {
+    "name": "SunG (Gandbosses)",
+    "url": "https://github.com/Gandbosses"
+  },
+  "homepage": "https://www.figma.com/design/7I7EYi1I6V0GYq32dmPysP/Progress",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Gandbosses/progress-ds.git"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Build a Desktop Focus Timer screen in Figma using the Progress Design System",
+    "Generate a Mobile Habits & Streak Freeze screen in Dark theme using Progress tokens",
+    "Audit this UI screen against the Progress Design System spacing, contrast, and CTA rules"
+  ]
+}
